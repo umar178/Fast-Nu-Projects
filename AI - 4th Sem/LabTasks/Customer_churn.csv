@@ -1,0 +1,16 @@
+CustomerID,Gender,Tenure,MonthlyCharges,ContractType,SupportCalls,Churn
+1,Male,12,500,Monthly,2,0
+2,Female,24,700,Yearly,1,0
+3,Male,6,300,Monthly,4,1
+4,Female,36,900,Yearly,0,0
+5,Male,18,600,Monthly,3,1
+6,Female,30,800,Yearly,1,0
+7,Male,3,200,Monthly,5,1
+8,Female,48,1000,Yearly,0,0
+9,Male,15,550,Monthly,2,1
+10,Female,20,650,Monthly,3,0
+11,Male,8,,Monthly,4,1
+12,Female,,750,Yearly,1,0
+13,Male,10,500,,2,1
+14,Female,40,950,Yearly,,0
+15,Male,5,250,Monthly,5,1
